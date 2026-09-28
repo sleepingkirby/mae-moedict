@@ -6,8 +6,8 @@ Latest Devuan removes Qt4 support. Recompiling for Qt5. A lot has changed in Qt5
 
 
 Need to install (as in, apt-get):
-qtwebengine5-dev
-libqt5webenginewidgets
+qtwebengine5-dev (Later versions, this is no longer needed. Libqt5webengine5 is still needed) 
+libqt5webenginewidgets5
 libqt5webengine5 (why need this AND qtwebengine5-dev? No idea... But you do.)
 
 in addition to:
