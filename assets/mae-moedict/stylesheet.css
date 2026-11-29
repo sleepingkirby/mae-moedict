@@ -1,8 +1,5 @@
-
-#char{
-font-size: 24pt;
-font-weight: 550;
-vertical-align: middle;
+* {
+  font-family: "Droid Sans Fallback", "Noto Sans Mono CJK TC", "DroidSansFallbackFull";
 }
 
 a{
@@ -37,3 +34,10 @@ display: none;
 .hide:hover .under{
 display: inline;
 }
+
+#char{
+font-size: 24pt;
+font-weight: 550;
+vertical-align: middle;
+}
+
