@@ -13,6 +13,23 @@ libqt5webengine5 (why need this AND qtwebengine5-dev? No idea... But you do.)
 in addition to:
 libqt5sql5-sqlite
 
+
+
+To compile, make sure to install:
+apt-get install build-essential
+apt-get install libfontconfig1
+apt-get install libglu1-mesa-dev -y
+apt-get install qtbase5-dev
+apt-get install qtwebengine5-dev
+apt-get install libqt5webview5 libqt5webview5-dev
+
+then
+qmake
+
+to make the C makefile
+
+then make
+
 ============================ old ==================================================================
 
 *NOTE: Current compile is for devuan/debian/ubuntu with additional compiles for maemo and windows*

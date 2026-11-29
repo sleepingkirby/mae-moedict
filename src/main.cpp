@@ -18,7 +18,6 @@
 #include <QGroupBox>
 #include <QDateTime>
 #include <QWebEnginePage>
-#include <QtWebKitWidgets/QWebFrame>
 #include "./main.h"
 
 //asset folder path

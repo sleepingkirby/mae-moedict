@@ -11,7 +11,7 @@ QT += core
 QT += sql
 QT += gui
 QT += widgets
-QT += webview
+QT += webview 
 QT += webengine
 QT += webenginewidgets
 
